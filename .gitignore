@@ -1,0 +1,42 @@
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Configurações de IDEs
+.idea/
+.vscode/
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Arquivos de configuração local
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Distribuição e empacotamento
+build/
+dist/
+*.egg-info/
+
+# Testes e cobertura
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+*.ipynb
